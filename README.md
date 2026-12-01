@@ -16,6 +16,41 @@
   </a>
 </p>
 
+<h3 align="center">🚀 Currently Building & Active Projects</h3>
+
+<table align="center">
+  <tr>
+    <th>Project</th>
+    <th>Focus</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ajgarciarias10/motor-agentico"><strong>motor-agentico</strong></a></td>
+    <td>Code agent with human-in-the-loop review: LiteLLM gateway, LangGraph orchestrator (FastAPI) & multi-project CLI</td>
+    <td>🚧 In Development</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ajgarciarias10/foodex"><strong>Foodex</strong></a></td>
+    <td>Final Degree Project (TFG) — Software Engineering</td>
+    <td>🚧 In Development</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ajgarciarias10/F1-BUGAMBRA"><strong>F1-BUGAMBRA</strong></a></td>
+    <td>Full-stack F1 fantasy & live auction platform with AI race summaries</td>
+    <td>✅ Active</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ajgarciarias10/GRAPHQLDESK"><strong>GRAPHQLDESK</strong></a></td>
+    <td>Enterprise desk sharing & workspace management platform</td>
+    <td>✅ Production</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ajgarciarias10/InternacionalizacionIPO"><strong>InternacionalizacionIPO</strong></a></td>
+    <td>Multi-language permission registry (ES, EN, JA, AR) in Java/Swing</td>
+    <td>✅ Active</td>
+  </tr>
+</table>
+
 <p align="center">
   <strong><a href="https://ajgarciarias10.github.io/">ajgarciarias10.github.io</a></strong><br/>
   <sub>Projects, screenshots, CV and contact — all of it lives there, not here.</sub>
